@@ -19,7 +19,7 @@ jobs:
   build:
     name: Build on Windows
     # windows-2025 ships Visual Studio 2026, matching the preset's generator and toolset.
-    runs-on: windows-2025
+    runs-on: windows-2025-vs2026
     timeout-minutes: 60
     env:
       VCPKG_BINARY_SOURCES: "clear;files,${{ github.workspace }}/b/vcpkg-binary-cache,readwrite"
